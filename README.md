@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="<img width="292" height="292" alt="Aerospace engineering" src="https://github.com/user-attachments/assets/2df09184-da20-4fcd-aba8-f6003ee21cd2" />
+<img width="292" height="292" alt="Aerospace engineering" src="https://github.com/user-attachments/assets/2df09184-da20-4fcd-aba8-f6003ee21cd2" />
 
 <h1>SDOHSAerospace Club</h1>
 
